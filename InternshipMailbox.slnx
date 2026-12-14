@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Internshipmailbox.Data/">
+    <Project Path="Internshipmailbox.Data/InternshipMailbox.Data.csproj" />
+  </Folder>
+  <Folder Name="/Internshipmailbox.Domain/">
+    <Project Path="Internshipmailbox.Domain/InternshipMailbox.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Internshipmailbox.Presentation/">
+    <Project Path="Internshipmailbox.Presentation/InternshipMailbox.Presentation.csproj" />
+  </Folder>
+</Solution>
